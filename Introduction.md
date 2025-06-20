@@ -7,7 +7,7 @@
 ## 📑 Daftar Isi
 
 - [Prasyarat](Getting%20Started/Prasyarat)
-- [Instalasi](Getting%20Started/Instalasi)
+- [Instalasi](Getting-Started/Installation)
 - [Konfigurasi Awal](Getting%20Started/Konfigurasi%20Awal)
 
 ---
