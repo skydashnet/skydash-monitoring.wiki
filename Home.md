@@ -1,6 +1,6 @@
 # SkydashNET Wiki
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/username/skydash-monitoring/ci.yml?branch=main)](https://github.com/username/skydash-monitoring/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/username/skydash-monitoring/ci.yml?branch=main)](https://github.com/skydashnet/skydash-monitoring/actions)
 [![License: ISC](https://img.shields.io/badge/license-ISC-blue.svg)](https://opensource.org/licenses/ISC)
 
 > Aplikasi web full-stack canggih untuk memantau dan mengelola perangkat MikroTik secara real-time.
