@@ -3,6 +3,7 @@
 * Getting Started
   * [Installation](Getting-Started/Installation)
   * [Quickstart](Getting-Started/Quickstart)
+  * [Databases](Getting-Started/Databases)
 * [Usage](Usage)
 * [Architecture](Architecture)
 * [API Reference](API Reference)
