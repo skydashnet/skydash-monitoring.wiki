@@ -1,4 +1,4 @@
-
+```markdown
 
 CREATE DATABASE IF NOT EXISTS `skydashnet_db`;
 
@@ -150,7 +150,6 @@ CREATE TABLE ip_pools (
   ip_end VARCHAR(45) NOT NULL,
   gateway VARCHAR(45) NOT NULL,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-  -- Pastikan setiap profil dalam satu workspace hanya punya satu pool IP
   UNIQUE KEY `workspace_profile_unique` (`workspace_id`, `profile_name`),
   FOREIGN KEY (workspace_id) REFERENCES workspaces(id) ON DELETE CASCADE
 );
@@ -164,3 +163,5 @@ CREATE TABLE alarms (
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   FOREIGN KEY (workspace_id) REFERENCES workspaces(id) ON DELETE CASCADE
 );
+
+```
