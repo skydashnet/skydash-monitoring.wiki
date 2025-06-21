@@ -1,34 +1,27 @@
-# SkydashNET Wiki
+# Selamat Datang di Wiki Skydash.NET!
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/username/skydash-monitoring/ci.yml?branch=main)](https://github.com/skydashnet/skydash-monitoring/actions)
-[![License: ISC](https://img.shields.io/badge/license-ISC-blue.svg)](https://opensource.org/licenses/ISC)
+Skydash.NET adalah aplikasi web *full-stack* yang dirancang untuk memonitoring dan mengelola perangkat MikroTik secara *real-time*. Proyek ini dibangun dengan teknologi modern untuk menyediakan antarmuka yang intuitif, mulai dari visualisasi data jaringan, manajemen pengguna, hingga pemetaan aset fisik.
 
-> Aplikasi web full-stack canggih untuk memantau dan mengelola perangkat MikroTik secara real-time.
+Wiki ini bertujuan untuk menjadi pusat dokumentasi yang membantu pengguna memahami, menginstal, dan menggunakan seluruh fitur yang ada di Skydash.NET.
 
----
+## Fitur Utama
 
-## 📖 Daftar Isi
+Berikut adalah beberapa fitur andalan yang bisa Anda temukan di aplikasi ini:
 
-- [Introduction](Introduction)
-- [Fitur Utama](Fitur%20Utama)
-- **Getting Started**
-  - [Prasyarat](Getting%20Started/Prasyarat)
-  - [Instalasi](Getting%20Started/Instalasi)
-  - [Konfigurasi Awal](Getting%20Started/Konfigurasi%20Awal)
-- **Usage**
-  - [Dasbor Real-time](Usage/Dasbor%20Real-time)
-  - [Manajemen PPPoE](Usage/Manajemen%20PPPoE)
-  - [Manajemen Hotspot](Usage/Manajemen%20Hotspot)
-  - [Aset & Pemetaan](Usage/Aset%20%26%20Pemetaan)
-  - [Otentikasi & Keamanan](Usage/Otentikasi%20%26%20Keamanan)
-- [Arsitektur & Database](Arsitektur%20%26%20Database)
-- [API Reference](API%20Reference)
-- [Tech Stack](Tech%20Stack)
-- [Contributing](Contributing)
-- [FAQ](FAQ)
-- [Changelog](Changelog)
-- [License](License)
+* **Dashboard Real-time**: Pantau penggunaan CPU, memori, dan lalu lintas jaringan (Ethernet & PPPoE) secara langsung menggunakan grafik interaktif yang diperbarui melalui WebSocket.
+* **Manajemen PPPoE & Hotspot**: Lihat ringkasan pengguna, kelola pengguna (tambah, aktifkan/nonaktifkan), dan pantau traffic live untuk setiap pengguna aktif.
+* **Manajemen Aset & Peta**: Tambah, edit, dan hapus aset fisik jaringan seperti ODC, ODP, dan Server, serta visualisasikan lokasinya di peta interaktif.
+* **Bot WhatsApp Interaktif**: Dapatkan notifikasi dan jalankan perintah langsung dari WhatsApp. Bot ini terintegrasi untuk memberikan laporan dan melakukan aksi cepat tanpa harus membuka dasbor.
+* **Sistem Keamanan Lengkap**: Login aman dengan verifikasi dua langkah (2FA) via OTP WhatsApp, manajemen sesi aktif, dan fitur keamanan lainnya untuk melindungi akun Anda.
+
+## Navigasi Wiki
+
+Untuk memulai, silakan kunjungi halaman-halaman berikut:
+
+* **[[Panduan Instalasi (Getting Started)]]**: Langkah-langkah lengkap untuk menjalankan proyek ini di lingkungan lokal Anda.
+* **[[Penjelasan Fitur (Features Deep Dive)]]**: Penjelasan mendalam mengenai setiap fitur yang tersedia.
+* **[[Struktur Database]]**: Perintah SQL dan skema yang diperlukan untuk menyiapkan database aplikasi.
 
 ---
 
-_Last updated: 2025-06-20_
+Terima kasih telah menggunakan Skydash.NET! Jika Anda menemukan bug atau memiliki ide untuk fitur baru, jangan ragu untuk membuka *issue* di repositori utama.
