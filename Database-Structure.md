@@ -174,6 +174,8 @@ CREATE TABLE `historical_stats` (
   `active_hotspot_count` INT DEFAULT 0,
   `total_rx_bytes` BIGINT DEFAULT 0,
   `total_tx_bytes` BIGINT DEFAULT 0,
+  `peak_rx_bps` BIGINT DEFAULT 0,
+  `peak_tx_bps` BIGINT DEFAULT 0,
   PRIMARY KEY (`id`),
   KEY `workspace_id_idx` (`workspace_id`),
   KEY `timestamp_idx` (`timestamp`),
