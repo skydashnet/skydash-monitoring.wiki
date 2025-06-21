@@ -19,7 +19,7 @@ Here are some of the mainstay features that you can find in this application:
 
 To get started, please visit the following pages:
 
-* **[[Getting Started]]**: Complete steps to run this project on your local environment.
+* **[[Installation Guide]]**: Complete steps to run this project on your local environment.
 * **[[Features Deep Dive]]**: An in-depth explanation of each available feature.
 * **[[Database Structure]]**: SQL commands and schemas required to set up the application database.
 
