@@ -42,6 +42,7 @@ CREATE TABLE `mikrotik_devices` (
   `password` varchar(255) DEFAULT NULL,
   `name` varchar(100) NOT NULL,
   `port` int(11) DEFAULT 8728,
+  `wan_interface` VARCHAR(100) NULL DEFAULT NULL,
   PRIMARY KEY (`id`),
   KEY `workspace_id` (`workspace_id`),
   CONSTRAINT `mikrotik_devices_ibfk_1` FOREIGN KEY (`workspace_id`) REFERENCES `workspaces` (`id`) ON DELETE CASCADE
