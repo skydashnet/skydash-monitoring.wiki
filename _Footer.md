@@ -1,0 +1,1 @@
+<p align=center>Copyright © 2025 | Skydash.NET</p>
