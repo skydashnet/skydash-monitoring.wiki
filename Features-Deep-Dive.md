@@ -16,8 +16,9 @@ Skydash.NET offers comprehensive management modules for both PPPoE and Hotspot s
 
 * **PPPoE Management**:
     * View a summary of total, active, and inactive secrets.
-    * See a complete list of all configured PPPoE secrets and their current status (active, inactive, disabled).
-    * Add new PPPoE users with an intelligent IP allocation system that automatically suggests the next available IP from a predefined pool.
+    * See a complete list of all configured PPPoE secrets and their current status.
+    * **(New)** Usernames in the list are now clickable, leading to a dedicated **User Detail Page** that shows specific information about that user, including their connected ODP asset.
+    * Add new PPPoE users with an intelligent IP allocation system from a predefined pool.
 * **Hotspot Management**:
     * View a summary of total registered and currently active Hotspot users.
     * Monitor a live list of active users, including their uptime, data usage for the session, and live upload/download speeds.
@@ -37,9 +38,15 @@ Visualize and manage your physical network infrastructure with an integrated map
 Control and monitor your network on the go using the integrated WhatsApp Bot.
 
 * **Setup**: The bot is powered by `@whiskeysockets/baileys` and can be enabled or disabled from the settings page.
-* **Command Handling**: The bot can process a wide range of commands, from simple status checks (`.ping`) to user management (`.kick`, `.disable`) and asset location queries (`.lokasi <nama-aset>`).
-* **Automated Reports**: Receive daily summary reports automatically, detailing 24-hour data usage, peak activity hours, and a current snapshot of active users.
-
+* **(New) Advanced Commands**: The bot's capabilities have been significantly expanded:
+    * **`.reboot`**: Securely reboot the active router with a two-step confirmation (`.reboot` then `.reboot confirm`).
+    * **`.backup <filename>`**: Create a configuration backup of the router and save it on the device with the specified name.
+    * **`.speedtest`**: Intelligently finds the best server and runs a live internet speed test, returning Ping, Jitter, Download, and Upload speeds.
+   
+* **(New) Proactive Alarms**: The bot can now act as a 24/7 network guard.
+    * **CPU Load Alarm**: Set a threshold (e.g., `.set alarm cpu 85`) to get a notification if the router's CPU usage is too high.
+    * **Device Offline Alarm**: Enable notifications (`.set alarm offline`) to be alerted immediately if the application cannot connect to your active router.
+   
 ## 5. Security & Authentication
 
 Security is a core aspect of Skydash.NET.
@@ -55,3 +62,7 @@ The application is designed for multi-device and multi-user environments.
 * **Multi-Device Support**: Add and manage multiple MikroTik devices within a single workspace.
 * **Active Device Selection**: Choose which device is currently being monitored by the dashboard and the bot.
 * **Workspace Cloning**: Easily share your entire workspace setup (including devices, assets, IP pools, etc.) with another user by generating a temporary, unique code.
+
+## 7. (New) Network Inspection Tools
+
+* **ARP Table Viewer**: A dedicated page to view the live ARP table from the active MikroTik device. This is crucial for identifying all connected devices, diagnosing IP conflicts, and enhancing network security.
