@@ -164,4 +164,19 @@ CREATE TABLE alarms (
   FOREIGN KEY (workspace_id) REFERENCES workspaces(id) ON DELETE CASCADE
 );
 
+CREATE TABLE `historical_stats` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `workspace_id` INT NOT NULL,
+  `device_id` INT NOT NULL,
+  `timestamp` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  `active_pppoe_count` INT DEFAULT 0,
+  `active_hotspot_count` INT DEFAULT 0,
+  `total_rx_bytes` BIGINT DEFAULT 0,
+  `total_tx_bytes` BIGINT DEFAULT 0,
+  PRIMARY KEY (`id`),
+  KEY `workspace_id_idx` (`workspace_id`),
+  KEY `timestamp_idx` (`timestamp`),
+  FOREIGN KEY (`workspace_id`) REFERENCES `workspaces`(`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 ```
