@@ -15,7 +15,7 @@ Before you begin, make sure your system has the following software installed:
 1.  **Cloning a Repository**
 Open a terminal or Git Bash, then clone this repository to your computer:
 ```bash
-git clone [https://github.com/skydashnet/skydash-monitoring.git](https://github.com/skydashnet/skydash-monitoring.git)
+git clone https://github.com/skydashnet/skydash-monitoring.git
 cd skydash-monitoring
 ```
 
