@@ -3,8 +3,8 @@
 ---
 
 * **GETTING STARTED**
-    * [[Panduan Instalasi (Getting Started)|Installation Guide]]
-    * [[Struktur Database|Database Structure]]
+    * [[Installation Guide]]
+    * [[Database Structure]]
 
 * **FEATURES**
     * [[Features Deep Dive]]
