@@ -182,6 +182,17 @@ CREATE TABLE `historical_stats` (
   FOREIGN KEY (`workspace_id`) REFERENCES `workspaces`(`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+CREATE TABLE `downtime_events` (
+  `id` INT AUTO_INCREMENT PRIMARY KEY,
+  `workspace_id` INT NOT NULL,
+  `pppoe_user` VARCHAR(255) NOT NULL,
+  `start_time` DATETIME NOT NULL,
+  `end_time` DATETIME,
+  `duration_seconds` INT,
+  INDEX `idx_workspace_user_start` (`workspace_id`, `pppoe_user`, `start_time`)
+);
+
 ALTER TABLE alarms
 MODIFY COLUMN type ENUM('PPPOE_TRAFFIC', 'CPU_LOAD', 'DEVICE_OFFLINE') NOT NULL;
+);
 ```
