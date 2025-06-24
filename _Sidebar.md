@@ -11,6 +11,7 @@
     * [[Advanced Configuration]]
     * [[Real-time Information Sidebar|Information Sidebar]]
     * [[ARP Table]]
+    * [[SLA Reporting System]]
 ---
 
 *Contribute to this Wiki*
