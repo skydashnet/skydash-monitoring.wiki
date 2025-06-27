@@ -9,6 +9,7 @@ Before you begin, make sure your system has the following software installed:
 * **Node.js**: Before you begin, make sure your system has the following software installed:
 * **pnpm**: The package manager used in this project. If it is not installed, run `npm install -g pnpm`.
 * **MySQL**: The database server to store all application data. You can use XAMPP, Laragon, or a standalone MySQL installation.
+* **RouterOS v7.xx**: for RestAPI connections
 
 ## 2. Project Installation
 
